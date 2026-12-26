@@ -1,0 +1,9 @@
+{
+    "parca_hareketleri":[{
+        "ariza_id":"KH1235",
+        "kullanilan_parca_kodu":"EXH110",
+        "dusulen_adet":1,
+        "aciklama":"ekran kartı eksenli sistem açılmama sorunu"
+        
+    }]
+}

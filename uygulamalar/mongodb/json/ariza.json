@@ -1,0 +1,19 @@
+{
+    "ariza_kayitlari":[{
+        "sube_adi":"merkez",
+        "sube_kodu":"MRK",
+        "cihaz":{
+            "ariza_id":"KH1235",
+            "cihaz_kodu":"BGS-01",
+            "oncelik_durumu":"kritik",
+            "ariza_durum":"kapandi",
+            "mudahale_adimlari":[
+                "Arıza tespiti yapıldı",
+                "Cihaza uygun parça istendi",
+                "Cihaza uygun parça takıldı",
+                "Sistem testleri yapıldı"
+                ],
+            "aciklama":"sistem açılmama sorunu"
+        }
+    }]
+}

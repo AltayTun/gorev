@@ -1,0 +1,37 @@
+Veri Nedir?
+-----------
+İşlenmemiş ham bilgi
+
+A)Yapay zeka dünyasında veri neden bu kadar önemli?
+Yapay zeka örneklerden öğrenir örnekler de veridir. Veri eksik hatalı veya taraflı olursa modelin sonuçları da öyle olur.
+
+B)Yapay zeka alanında veri ile neler yapılıyor?
+Toplama: Web siteleri, sensörler, anketler veya veri tabanlarından veri alınır.
+Temizleme: Eksik, hatalı ve tekrar eden kayıtlar düzeltilir veya silinir.
+Etiketleme: Gerektiğinde verinin ne olduğu belirtilir. Örneğin bir fotoğrafa “kedi” yazılır.
+Veriyi Bölme: Veri, eğitim ve test (ve gerekirse doğrulama) setlerine ayrılır.
+Eğitme: Model, verideki örüntüleri öğrenir.
+Test etme: Modelin daha önce görmediği verilerde ne kadar başarılı olduğu ölçülür.
+Güncelleme ve İzleme: Canlıda çalışan model yeni verilerle takip edilir ve performans düşerse tekrar eğitilir.
+
+C)Yapay zekalar oluşturulurken ne çeşit veriler nasıl kullanılıyor?
+
+Yapılandırılmış veri: Yapısal veriler, tablo formatında düzenli alanlara sahip olan verilerdir. (Excel/SQL)
+Yarı yapılandırılmış veri: Belirli bir yapıya sahip olsa da klasik tablo düzeninde olmayan veriler bu gruba girer. (JSON/XML)
+Yapılandırılmamış veri:Önceden tanımlanmış bir şemaya veya satır-sütun düzenine uymayan, doğrudan SQL sorgularıyla kolayca filtrelenip raporlanamayan verilerdir (PDF/Görsel/ses)
+
+Görüntü ve Video Verileri:Computer Vision projelerinde kullanılan veri türleridir. AI, bu verileri piksel düzeyinde analiz eder.
+Ses ve konuşma verileri:Ses verileri, konuşma tanıma ve duygu analizi gibi projelerde kullanılır.
+Sensör ve loT verileri:Gerçek zamanlı ve yüksek hacimli bu veriler, özellikle üretim ve lojistik AI projelerinde kullanılır.
+
+Computer Vision:Bilgisayarların dijital fotoğraf ve videolardan anlam çıkarmasını, nesneleri tanımasını ve görsel verilere göre karar vermesini sağlayan yapay zekâ ve mühendislik alanıdır
+
+Etiketli veri(denetimli öğrenme): Doğru sonucu bilinen veriler
+Etiketsiz veri(denetimsiz öğrenme): Ham ve sınıflandırılmamış veriler
+
+D)Veri her zaman aynı formatta mı olmalı değişiklik gösterebilir mi yoksa tüm dünyada standart m?
+Verinin türüne ve kullanım amacına göre formatıda değişr.Veriler kullanılmadan önce ortak bir düzene getirilerek kullanılır
+
+E)Veriler nasıl ve nerelerde depolanır?
+Veriler dosya olarak veya veri tabanlarında saklanır. Fiziksel olarak bilgisayar diskleri şirket sunucuları veya bulut sistemleri  kullanılır. 
+Büyük miktarda ham veri için veri gölü düzenlenmiş ve analize hazır veri için veri ambarı kullanılır.

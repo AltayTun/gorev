@@ -1,0 +1,16 @@
+Veri tabanı nedir?
+------------------
+Yapılandırılmış verilerin depolandığı yer.Veri tabanları verilerin kolayca erişilmesini güncellenmesini sorgulanmasını ve analiz edilmesini sağlar.
+
+A)SQL ve NoSQl olark ayrılmasının sebebi nedir?
+
+           SQL                          NoSQL
+        ----------                    ----------
+*   İlişkisel veri tabanı            İlişkisel olmayan veri tabanı
+*   Dikey olarak ölçeklenir          Yatay olarak ölçeklenir
+
+Dikey olarak ölçekleme:Ek kaynak eklenebilme
+Yatay olarak ölçekleme:Birden fazla makine arasında bağ kurarak yetersiz makine desteklenir
+
+İlişkisel veri tabanı:verileri düzenli tablolar halinde tutan ve bu tabloları ortak kimlik numaraları üzerinden birbirine bağlayan sistemdir.
+İlişkisel olmayan veri tabanı:Verileri klasik tablolardaki gibi satır ve sütunlara sıkıştırmak yerine en rahat nasıl duruyorlarsa öyle  saklayan modern veri tabanı sistemidir.

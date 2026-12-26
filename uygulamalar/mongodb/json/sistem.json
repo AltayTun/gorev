@@ -1,0 +1,35 @@
+{
+    "subeler":[{
+        "sube_adi":"merkez",
+        "sube_kodu":"MRK",
+        "cihazlar":[{
+            "cihaz_kodu":"BGS-01",
+            "cihaz_adi":"bilgisayar",
+            "model_garanti_durumu":true,
+            "mevcut_durum":"serviste"
+        }]
+
+        
+    },{
+        "sube_adi":"kuzey",
+        "sube_kodu":"KZY",
+        "cihazlar":[{
+            "cihaz_kodu":"TBL-01",
+            "cihaz_adi":"tablet",
+            "model_garanti_durumu":false,
+            "mevcut_durum":"aktif"
+        }]
+    },{
+        "sube_adi":"guney",
+        "sube_kodu":"GNY",
+        "cihazlar":[{
+            "cihaz_kodu":"TLF-01",
+            "cihaz_adi":"telefon",
+            "model_garanti_durumu":true,
+            "mevcut_durum":"arizali"
+        }]
+    }]
+    
+
+
+}

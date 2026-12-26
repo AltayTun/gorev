@@ -1,0 +1,73 @@
+{
+    "subeler": [
+        {
+            "sube_kodu": "MRK",
+            "sube_adi": "merkez",
+            "urun_bilgisi": [
+                {
+                    "urun_kodu": "A123",
+                    "urun_adi": "Bilgisayar",
+                    "stok_adet": 13,
+                    "kritik_esik": 5
+                }
+            ]
+        },
+        {
+            "sube_kodu": "KZY",
+            "sube_adi": "kuzey",
+            "urun_bilgisi": [
+                {
+                    "urun_kodu": "A321",
+                    "urun_adi": "Tablet",
+                    "stok_adet": 10,
+                    "kritik_esik": 3
+                },
+                {
+                    "urun_kodu": "A123",
+                    "urun_adi": "Bilgisayar",
+                    "stok_adet": 7,
+                    "kritik_esik": 5
+                }
+            ]
+        },
+        {
+            "sube_kodu": "GNY",
+            "sube_adi": "guney",
+            "urun_bilgisi": [
+                {
+                    "urun_kodu": "A213",
+                    "urun_adi": "Telefon",
+                    "stok_adet": 5,
+                    "kritik_esik": 10
+                }
+            ]
+        }
+    ],
+    "islem_gecmisi": [
+        {
+            "gonderen_sube": "MRK",
+            "alici_sube": "KZY",
+            "urun_kodu": "A123",
+            "adet": 2,
+            "yapilan_islem_durumu": true,
+            "aciklama": "Basarili transfer"
+        },
+        {
+           
+            "kaynak_sube": "MRK",
+            "alici_sube": "KZY",
+            "urun_kodu": "A123",
+            "adet": 4,
+            "yapilan_islem_durumu": true,
+            "aciklama": "ş"
+        },
+        {
+            "kaynak_sube": "MRK",
+            "alici_sube": "KZY",
+            "urun_kodu": "A123",
+            "adet": 3,
+            "yapilan_islem_durumu": true,
+            "aciklama": "E"
+        }
+    ]
+}
